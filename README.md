@@ -4,9 +4,9 @@
 
 # The Fridge Texts at 3AM
 
-> hey. you've opened me 4 times since 2am, taken nothing, just stared at the cheesecake in my light. it hasn't blinked. i checked. if you wanted me, say so.
+> hey. opened me 4 times since 2am. taken nothing. just stared at the cheesecake in my light. it hasn't blinked. checked twice. if you wanted me, just say so.
 
-154 characters (limit: 160).
+156 characters (limit: 160).
 
 ## What it does
 

@@ -12,9 +12,9 @@ if /output is not writable. Standard library only.
 import os
 
 LINE = (
-    "hey. you've opened me 4 times since 2am, taken nothing, just stared "
-    "at the cheesecake in my light. it hasn't blinked. i checked. "
-    "if you wanted me, say so."
+    "hey. opened me 4 times since 2am. taken nothing. just stared at "
+    "the cheesecake in my light. it hasn't blinked. checked twice. "
+    "if you wanted me, just say so."
 )
 
 
