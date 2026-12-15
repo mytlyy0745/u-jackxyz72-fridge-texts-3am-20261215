@@ -13,8 +13,8 @@ import os
 
 LINE = (
     "hey. you've opened me 4 times since 2am, taken nothing, just stared "
-    "at the cheesecake like it might blink first. if you wanted to see me, "
-    "just say so."
+    "at the cheesecake in my light. it hasn't blinked. i checked. "
+    "if you wanted me, say so."
 )
 
 
